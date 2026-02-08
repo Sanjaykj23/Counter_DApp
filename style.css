@@ -1,0 +1,115 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #f8fafc;
+}
+
+/* Main Card */
+.container {
+  background: rgba(15, 23, 42, 0.95);
+  width: 400px;
+  padding: 30px 25px;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #38bdf8;
+}
+
+/* Count */
+h2 {
+  margin: 15px 0;
+  font-size: 22px;
+}
+
+#cnt {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+/* Buttons */
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  background: #475569;
+  cursor: not-allowed;
+}
+
+/* Connect Button */
+.connect-btn {
+  background: #22c55e;
+}
+
+.connect-btn:hover {
+  background: #16a34a;
+}
+
+/* History Section */
+.history {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.history h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #facc15;
+}
+
+/* List */
+ul {
+  list-style: none;
+  max-height: 180px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+ul::-webkit-scrollbar {
+  width: 5px;
+}
+
+ul::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 10px;
+}
+
+li {
+  background: #020617;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  font-size: 13px;
+  border-left: 3px solid #38bdf8;
+}

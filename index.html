@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Counter DApp</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.6.2/dist/ethers.umd.min.js"></script>
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🔢 Counter DApp</h1>
+
+    <button class="connect-btn" onclick="connectwallet()">
+      Connect Wallet
+    </button>
+
+    <h2>
+      Count: <span id="cnt">0</span>
+    </h2>
+
+    <div>
+
+      <button onclick="increasecnt()">Increase</button>
+
+      <button onclick="decreasecnt()" id="dec">
+        Decrease
+      </button>
+
+      <button onclick="reset()" id="res">
+        Reset
+      </button>
+
+    </div>
+
+    <div class="history">
+
+      <h3>📜 Activity Log</h3>
+
+      <ul id="unorderls"></ul>
+
+    </div>
+  </div>
+  <style rel="stylesheet" href="./style.css"></style>
+</body>
+</html>
